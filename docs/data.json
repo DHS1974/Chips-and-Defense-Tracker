@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:32+00:00",
+  "generated_at": "2026-12-13T22:00+00:00",
   "stocks": [
     {
       "ticker": "SNDK",
@@ -20,7 +20,7 @@
       "sector": "chips",
       "price": 756.75,
       "currency": "USD",
-      "target": "1,432 USD",
+      "target": "1,421 USD",
       "rating": "buy",
       "badge": "Strong Buy",
       "analysts": "45 analysts"
