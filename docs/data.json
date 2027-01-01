@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T14:46+00:00",
+  "generated_at": "2027-01-01T15:12+00:00",
   "stocks": [
     {
       "ticker": "SNDK",
       "name": "SanDisk",
       "country": "United States",
       "sector": "chips",
-      "price": 85.89,
+      "price": 83.77,
       "currency": "USD",
       "target": "220 USD",
       "rating": "buy",
@@ -18,19 +18,19 @@
       "name": "Micron",
       "country": "United States",
       "sector": "chips",
-      "price": 688.84,
+      "price": 680.03,
       "currency": "USD",
-      "target": "1,287 USD",
+      "target": "1,249 USD",
       "rating": "buy",
       "badge": "Strong Buy",
-      "analysts": "46 analysts"
+      "analysts": "45 analysts"
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
       "country": "United States",
       "sector": "chips",
-      "price": 135.8301,
+      "price": 134.85,
       "currency": "USD",
       "target": "232 USD",
       "rating": "buy",
@@ -42,19 +42,19 @@
       "name": "Broadcom",
       "country": "United States",
       "sector": "chips",
-      "price": 390.16,
+      "price": 386.85,
       "currency": "USD",
-      "target": "502 USD",
+      "target": "504 USD",
       "rating": "buy",
       "badge": "Strong Buy",
-      "analysts": "47 analysts"
+      "analysts": "46 analysts"
     },
     {
       "ticker": "TSM",
       "name": "Taiwan Semiconductor",
       "country": "Taiwan",
       "sector": "chips",
-      "price": 340.5,
+      "price": 339.09,
       "currency": "USD",
       "target": "592 USD",
       "rating": "hold",
@@ -66,12 +66,12 @@
       "name": "Advanced Micro Devices",
       "country": "United States",
       "sector": "chips",
-      "price": 467.48,
+      "price": 466.37,
       "currency": "USD",
-      "target": "643 USD",
+      "target": "644 USD",
       "rating": "buy",
       "badge": "Strong Buy",
-      "analysts": "49 analysts"
+      "analysts": "48 analysts"
     },
     {
       "ticker": "RHM.DE",
