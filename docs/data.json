@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:12+00:00",
+  "generated_at": "2027-01-02T13:56+00:00",
   "stocks": [
     {
       "ticker": "SNDK",
@@ -8,10 +8,10 @@
       "sector": "chips",
       "price": 83.77,
       "currency": "USD",
-      "target": "220 USD",
+      "target": "216 USD",
       "rating": "buy",
       "badge": "Strong Buy",
-      "analysts": "24 analysts"
+      "analysts": "25 analysts"
     },
     {
       "ticker": "MU",
@@ -56,10 +56,10 @@
       "sector": "chips",
       "price": 339.09,
       "currency": "USD",
-      "target": "592 USD",
-      "rating": "hold",
-      "badge": "N/A",
-      "analysts": "20 analysts"
+      "target": "597 USD",
+      "rating": "buy",
+      "badge": "Strong Buy",
+      "analysts": "19 analysts"
     },
     {
       "ticker": "AMD",
